@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pepsi 3D Watch Experience</title>
+
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+<style>
+body {
+  margin: 0;
+  background: #101010;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+header {
+  padding: 25px 10px;
+}
+h1 {
+  color: #e8c98a;
+  font-size: 24px;
+}
+model-viewer {
+  width: 100%;
+  height: 65vh;
+  background: radial-gradient(#333,#101010);
+}
+p {
+  color: #bbb;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ROLEX GMT-MASTER II</h1>
+<p>PEPSI EDITION</p>
+</header>
+
+<model-viewer
+src="watch.glb"
+alt="Pepsi watch 3D model"
+camera-controls
+auto-rotate
+ar
+shadow-intensity="1"
+>
+</model-viewer>
+
+<p>حرّك الساعة بإصبعك لمشاهدة التفاصيل</p>
+<p>اضغط على AR لتجربة الساعة في الواقع</p>
+
+</body>
+</html>
